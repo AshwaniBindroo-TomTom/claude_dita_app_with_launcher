@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+lxml
+requests
+python-multipart
+python-dotenv
